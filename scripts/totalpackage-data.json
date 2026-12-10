@@ -1,0 +1,56 @@
+{
+  "show": {
+    "name": "Total Package",
+    "host": "Marcel Grasschopp",
+    "website": "https://www.total-package.net",
+    "spotify": "https://open.spotify.com/show/6JvT6i7sRX20uQ4veOJZYl",
+    "apple": "https://podcasts.apple.com/podcast/id1767644743",
+    "youtube": "https://www.youtube.com/@MarcelGrasschopp"
+  },
+  "episodes": [
+    {
+      "slug": "blutbild-check-live",
+      "number": 97,
+      "date": "2026-01-26",
+      "title": "Blutbild-Check live: Was sich wirklich verbessert hat (und was nicht)",
+      "summary": "Marcel und ich gehen sein aktuelles Blutbild live durch: welche Werte sich verbessert haben, welche Marker sich zu prüfen lohnen, wo die größten Risiken liegen und welche Rolle Stress, Ernährung, Supplements und TRT spielen.",
+      "marcel_url": "https://www.total-package.net/episodes/blutbild-check-live-was-sich-wirklich-verbessert-hat-und-was-nicht",
+      "spotify_id": "0PVCjg4qhlLMmRdCuMqAu2",
+      "youtube_id": "Sj4oxPmrduY",
+      "page": false
+    },
+    {
+      "slug": "erkaeltungen-supplements",
+      "number": 87,
+      "date": "2025-11-16",
+      "title": "So umgehe ich Erkältungen: Supplements, Hausmittel und Mythen",
+      "summary": "Wie du dein Immunsystem stärkst, welche Erkältungsmythen nicht stimmen, was bei einer beginnenden Erkältung hilft und welche Nährstoffe wichtig sind. Dazu meine Counterstrike-Methode.",
+      "marcel_url": "https://www.total-package.net/episodes/so-umgehe-ich-erkltungen-supplements-hausmittel-und-mythen-experten-talk-mit-lukas-heck",
+      "spotify_id": "5T6mILdr3Al6qpAifKTtWu",
+      "youtube_id": "JZmWd19i_Zc",
+      "page": false
+    },
+    {
+      "slug": "darmgesundheit",
+      "number": 83,
+      "date": "2025-10-26",
+      "title": "Warum Fast Food manchmal „gesünder“ ist als Gemüse",
+      "summary": "Es geht um Darmgesundheit: Reizdarm, wie Ernährung die Verdauung beeinflusst, das Mikrobiom, Supplements und ein Ansatz in drei Schritten, um besser zu verdauen.",
+      "marcel_url": "https://www.total-package.net/episodes/warum-fast-food-manchmal-gesnder-ist-als-gemse",
+      "spotify_id": "7IIs2KL6rPYCoG9OOoDWn2",
+      "youtube_id": "6D41z4S1sD8",
+      "page": false
+    },
+    {
+      "slug": "performance-health-supplements",
+      "number": 68,
+      "date": "2025-09-01",
+      "title": "Performance, Health und Supplements",
+      "summary": "Das erste Gespräch: mein Hintergrund, Marcels Gesundheit, Hebel gegen das Altern, der Wert von Supplements, optimale Gesundheitsmarker und der Mythos Kohlenhydrate.",
+      "marcel_url": "https://www.total-package.net/episodes/performance-health-und-supplements-experten-talk-mit-lukas-heck",
+      "spotify_id": "3c4JAgmOiFLdOMPqwxbFUG",
+      "youtube_id": "2gi36fuRgSs",
+      "page": false
+    }
+  ]
+}
