@@ -41,7 +41,7 @@ a,button,input,label{touch-action:manipulation}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 .fine{font-size:.86rem;color:var(--muted)}
 .nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;max-width:1160px}
+.nav .wrap{display:flex;align-items:center;justify-content:flex-end;gap:16px;min-height:68px;max-width:1160px}
 .brand{font-weight:700;letter-spacing:.32em;text-decoration:none;font-size:1.05rem}
 .sec{padding-block:clamp(48px,7vw,96px)}
 .hero{padding-block:clamp(56px,9vw,120px) clamp(32px,5vw,56px)}
@@ -121,7 +121,6 @@ ${fontFaces}
 <body>
 <a class="skip" href="#top">Zum Inhalt springen</a>
 <header class="nav"><div class="wrap">
-  <a class="brand" href="/de/" aria-label="Lukas Heck, Startseite">HECK</a>
   <a class="btn btn-primary btn-sm" href="${CAL}" target="_blank" rel="noopener">Erstgespräch</a>
 </div></header>
 <main id="top">
@@ -163,7 +162,7 @@ function overview() {
   <h1>Lukas bei Total Package</h1>
   <p class="lead">Total Package ist der Podcast von ${esc(s.host)}. Marcel ist seit Jahren mein Kunde, wir arbeiten gemeinsam an seiner Biologie und an seinem Training. Im Rahmen dieser Zusammenarbeit teilen wir einige der Ergebnisse und sprechen über bestimmte Themen.</p>
   <div class="btns">
-    <a class="btn btn-primary" href="${s.spotify}" target="_blank" rel="noopener">Total Package auf Spotify</a>
+    <a class="btn btn-secondary" href="${s.spotify}" target="_blank" rel="noopener">Spotify</a>
     <a class="btn btn-secondary" href="${s.youtube}" target="_blank" rel="noopener">YouTube</a>
     <a class="btn btn-secondary" href="${s.apple}" target="_blank" rel="noopener">Apple Podcasts</a>
   </div>
