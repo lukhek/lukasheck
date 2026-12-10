@@ -156,7 +156,7 @@ function overview() {
   const s = data.show;
   const body = `
 <section class="hero"><div class="wrap">
-  <h1>Lukas als Experte zu Gast bei Total Package</h1>
+  <h1>Lukas zu Gast bei Total Package</h1>
   <p class="lead">Total Package ist der Podcast von ${esc(s.host)}. Marcel ist seit Jahren mein Kunde, wir arbeiten gemeinsam an seiner Biologie und an seinem Training. Im Rahmen dieser Zusammenarbeit teilen wir einige der Ergebnisse und sprechen über bestimmte Themen.</p>
   <div class="btns">
     <a class="btn btn-secondary" href="${s.spotify}" target="_blank" rel="noopener">Spotify</a>
@@ -186,7 +186,7 @@ ${eps.map(e => `    <li class="ep">
 </div></section>`;
   const jsonld = {
     '@context': 'https://schema.org', '@type': 'CollectionPage',
-    name: 'Lukas als Experte zu Gast bei Total Package', url: `${SITE}/totalpackage/`, inLanguage: 'de',
+    name: 'Lukas zu Gast bei Total Package', url: `${SITE}/totalpackage/`, inLanguage: 'de',
     about: { '@type': 'PodcastSeries', name: s.name, url: s.website, author: { '@type': 'Person', name: s.host } },
     mainEntity: { '@type': 'ItemList', itemListElement: eps.map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: e.page ? `${SITE}/totalpackage/${e.slug}/` : e.marcel_url, name: e.title })) }
   };
