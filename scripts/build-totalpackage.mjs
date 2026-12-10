@@ -120,9 +120,6 @@ ${fontFaces}
 </head>
 <body>
 <a class="skip" href="#top">Zum Inhalt springen</a>
-<header class="nav"><div class="wrap">
-  <a class="btn btn-primary btn-sm" href="${CAL}" target="_blank" rel="noopener">Erstgespräch</a>
-</div></header>
 <main id="top">
 ${body}
 <section class="sec deep final">
