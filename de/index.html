@@ -324,7 +324,15 @@ details p{padding:0 40px 24px 0;color:var(--muted);max-width:62ch}
 .insider .ins-form{max-width:440px}@media(max-width:899px){.insider .ins-form{max-width:none}}
 .ins-form input[type=email]::placeholder{color:var(--muted);opacity:.8}
 .ins-form button.btn{width:100%}
-@media(min-width:900px){.insider{grid-template-columns:1fr;gap:26px}.insider .ins-form{max-width:480px}}
+@media(min-width:900px){
+.insider{grid-template-columns:1fr;justify-items:center;text-align:center;gap:30px;padding-block:clamp(40px,5vw,64px)}
+.insider .lead{margin-inline:auto}
+.insider .ins-form{max-width:620px;margin-inline:auto;grid-template-columns:1fr auto;column-gap:12px;row-gap:14px;text-align:left}
+.insider .ins-form input[type=email]{grid-column:1;grid-row:1}
+.insider .ins-form button.btn{grid-column:2;grid-row:1;width:auto;padding-inline:30px;white-space:nowrap}
+.insider .ins-form label.ins-c{grid-column:1/-1;grid-row:2;justify-content:center}
+.insider .ins-form .ins-msg{grid-column:1/-1;grid-row:3;text-align:center;min-height:0}
+}
 </style>
 </head>
 <body>
@@ -564,7 +572,7 @@ details p{padding:0 40px 24px 0;color:var(--muted);max-width:62ch}
         <p class="lead">Trag dich in den HECK Insider ein und bekomme frische Updates und exklusive Inhalte direkt per E-Mail.</p>
       </div>
       <form class="ins-form" data-source="home" novalidate>
-        <input type="email" name="email" placeholder="Deine E-Mail-Adresse" autocomplete="email" required aria-label="Deine E-Mail-Adresse">
+        <input type="email" name="email" placeholder="Deine E-Mail-Adresse" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" required aria-label="Deine E-Mail-Adresse">
         <input class="ins-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
         <label class="ins-c"><input type="checkbox" name="consent"><span>Ich möchte den HECK Insider per E-Mail erhalten. Abmeldung ist jederzeit möglich. Mehr in der <a href="/datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a>.</span></label>
         <button class="btn btn-primary" type="submit">HECK Insider beitreten</button>
@@ -627,6 +635,32 @@ details p{padding:0 40px 24px 0;color:var(--muted);max-width:62ch}
 })();
 </script>
 
-<script src="/assets/insider-form.js" defer></script>
+<script>
+// Wiederverwendbar: <form class="ins-form" data-source="home"> (Sprache aus <html lang>)
+(function(){
+  var T={
+    de:{ok:'Danke, du bist dabei.',email:'Bitte gib eine gültige E-Mail-Adresse ein.',consent:'Bitte stimme dem Erhalt des HECK Insider zu.',err:'Das hat leider nicht geklappt. Bitte versuche es gleich noch einmal.'},
+    en:{ok:'Thank you, you are in.',email:'Please enter a valid email address.',consent:'Please agree to receive the HECK Insider.',err:'Something went wrong. Please try again in a moment.'}
+  };
+  var lang=(document.documentElement.lang||'en').slice(0,2)==='de'?'de':'en';
+  document.querySelectorAll('form.ins-form').forEach(function(f){
+    var msg=f.querySelector('.ins-msg'),btn=f.querySelector('button');
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var email=f.elements.email.value.trim(),consent=f.elements.consent.checked;
+      msg.className='ins-msg';
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){msg.textContent=T[lang].email;msg.classList.add('err');return;}
+      if(!consent){msg.textContent=T[lang].consent;msg.classList.add('err');return;}
+      btn.disabled=true;var lbl=btn.textContent;btn.textContent=lang==='de'?'Wird gesendet…':'Sending…';
+      fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({email:email,consent:true,lang:lang,source:f.dataset.source||'website',website:f.elements.website.value})})
+      .then(function(r){if(!r.ok)throw 0;msg.textContent=T[lang].ok;msg.classList.add('ok');f.reset();
+        if(window.fbq)try{fbq('track','Lead')}catch(x){}})
+      .catch(function(){msg.textContent=T[lang].err;msg.classList.add('err');})
+      .then(function(){btn.disabled=false;btn.textContent=lbl;});
+    });
+  });
+})();
+</script>
 </body>
 </html>

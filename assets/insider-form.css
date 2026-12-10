@@ -13,4 +13,14 @@
 .insider .ins-form{max-width:440px}@media(max-width:899px){.insider .ins-form{max-width:none}}
 .ins-form input[type=email]::placeholder{color:var(--muted);opacity:.8}
 .ins-form button.btn{width:100%}
-@media(min-width:900px){.insider{grid-template-columns:1fr;gap:26px}.insider .ins-form{max-width:480px}}
+@media(min-width:900px){
+.insider{grid-template-columns:1fr;justify-items:center;text-align:center;gap:30px;padding-block:clamp(40px,5vw,64px)}
+.insider .lead{margin-inline:auto}
+.insider .ins-form{max-width:620px;margin-inline:auto;grid-template-columns:1fr auto;column-gap:12px;row-gap:14px;text-align:left}
+.insider .ins-form input[type=email]{grid-column:1;grid-row:1}
+.insider .ins-form button.btn{grid-column:2;grid-row:1;width:auto;padding-inline:30px;white-space:nowrap}
+.insider .ins-form label.ins-c{grid-column:1/-1;grid-row:2;justify-content:center}
+.insider .ins-form .ins-msg{grid-column:1/-1;grid-row:3;text-align:center;min-height:0}
+}
+.ins-form{touch-action:manipulation}
+.ins-form label.ins-c input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}

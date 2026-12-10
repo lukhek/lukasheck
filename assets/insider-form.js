@@ -13,13 +13,13 @@
       msg.className='ins-msg';
       if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){msg.textContent=T[lang].email;msg.classList.add('err');return;}
       if(!consent){msg.textContent=T[lang].consent;msg.classList.add('err');return;}
-      btn.disabled=true;
+      btn.disabled=true;var lbl=btn.textContent;btn.textContent=lang==='de'?'Wird gesendet…':'Sending…';
       fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},
         body:JSON.stringify({email:email,consent:true,lang:lang,source:f.dataset.source||'website',website:f.elements.website.value})})
       .then(function(r){if(!r.ok)throw 0;msg.textContent=T[lang].ok;msg.classList.add('ok');f.reset();
         if(window.fbq)try{fbq('track','Lead')}catch(x){}})
       .catch(function(){msg.textContent=T[lang].err;msg.classList.add('err');})
-      .then(function(){btn.disabled=false;});
+      .then(function(){btn.disabled=false;btn.textContent=lbl;});
     });
   });
 })();
