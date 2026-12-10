@@ -43,8 +43,9 @@ a,button,input,label{touch-action:manipulation}
 .nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:flex-end;gap:16px;min-height:68px;max-width:1160px}
 .brand{font-weight:700;letter-spacing:.32em;text-decoration:none;font-size:1.05rem}
+.top{padding-top:18px;font:500 .85rem var(--font)}.top a{color:var(--muted);text-decoration:none}.top a:hover{color:var(--fg)}
 .sec{padding-block:clamp(48px,7vw,96px)}
-.hero{padding-block:clamp(56px,9vw,120px) clamp(32px,5vw,56px)}
+.hero{padding-block:clamp(36px,7vw,96px) clamp(32px,5vw,56px)}
 .hero h1{font-size:clamp(2.1rem,5.4vw,3.9rem);font-weight:300;max-width:20ch}
 .lead{color:var(--muted);max-width:62ch;font-size:1.08rem}
 .hero .lead{margin-top:24px}
@@ -120,6 +121,7 @@ ${fontFaces}
 </head>
 <body>
 <a class="skip" href="#top">Zum Inhalt springen</a>
+<div class="wrap top"><a href="/de/">← Zur Startseite</a></div>
 <main id="top">
 ${body}
 <section class="sec deep final">
@@ -129,7 +131,7 @@ ${body}
     <div class="btns"><a class="btn btn-primary" href="${CAL}" target="_blank" rel="noopener">Kostenloses Erstgespräch</a></div>
     <div class="legal">
       <p>Die Folgen zeigen einen Einzelfall. Das Angebot dient der Förderung von Wohlbefinden und Leistungsfähigkeit. Es ersetzt keine ärztliche Diagnose oder Behandlung und ist nicht zur Erkennung oder Behandlung von Krankheiten bestimmt. Bei Beschwerden oder Verdacht auf eine Erkrankung wende dich an eine Ärztin oder einen Arzt.</p>
-      <div class="foot"><span>© HECK Health &amp; Performance · Lukas Heck</span><span><a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></span></div>
+      <div class="foot"><span>© HECK Health &amp; Performance · Lukas Heck</span><span><a href="/de/">Startseite</a> · <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></span></div>
     </div>
   </div>
 </section>
