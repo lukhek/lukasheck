@@ -45,7 +45,7 @@ a,button,input,label{touch-action:manipulation}
 .brand{font-weight:700;letter-spacing:.32em;text-decoration:none;font-size:1.05rem}
 .sec{padding-block:clamp(48px,7vw,96px)}
 .hero{padding-block:clamp(56px,9vw,120px) clamp(32px,5vw,56px)}
-.hero h1{font-size:clamp(2.3rem,6vw,4.4rem);font-weight:300;max-width:16ch}
+.hero h1{font-size:clamp(2.1rem,5.4vw,3.9rem);font-weight:300;max-width:20ch}
 .lead{color:var(--muted);max-width:62ch;font-size:1.08rem}
 .hero .lead{margin-top:24px}
 .hero .btns{margin-top:34px}
@@ -156,7 +156,7 @@ function overview() {
   const s = data.show;
   const body = `
 <section class="hero"><div class="wrap">
-  <h1>Lukas bei Total Package</h1>
+  <h1>Lukas als Experte zu Gast bei Total Package</h1>
   <p class="lead">Total Package ist der Podcast von ${esc(s.host)}. Marcel ist seit Jahren mein Kunde, wir arbeiten gemeinsam an seiner Biologie und an seinem Training. Im Rahmen dieser Zusammenarbeit teilen wir einige der Ergebnisse und sprechen über bestimmte Themen.</p>
   <div class="btns">
     <a class="btn btn-secondary" href="${s.spotify}" target="_blank" rel="noopener">Spotify</a>
@@ -186,7 +186,7 @@ ${eps.map(e => `    <li class="ep">
 </div></section>`;
   const jsonld = {
     '@context': 'https://schema.org', '@type': 'CollectionPage',
-    name: 'Lukas bei Total Package', url: `${SITE}/totalpackage/`, inLanguage: 'de',
+    name: 'Lukas als Experte zu Gast bei Total Package', url: `${SITE}/totalpackage/`, inLanguage: 'de',
     about: { '@type': 'PodcastSeries', name: s.name, url: s.website, author: { '@type': 'Person', name: s.host } },
     mainEntity: { '@type': 'ItemList', itemListElement: eps.map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: e.page ? `${SITE}/totalpackage/${e.slug}/` : e.marcel_url, name: e.title })) }
   };
