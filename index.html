@@ -309,6 +309,7 @@ details p{padding:0 40px 24px 0;color:var(--muted);max-width:62ch}
 </style>
 
 <style>html{color-scheme:dark;background:#0A191C}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="stylesheet" href="/assets/insider-form.css">
 </head>
 <body>
 <header class="nav">
@@ -544,9 +545,15 @@ details p{padding:0 40px 24px 0;color:var(--muted);max-width:62ch}
       <div>
         <div class="eyebrow">HECK Insider</div>
         <h2>Not ready yet? Start for free.</h2>
-        <p class="lead">Evidence-based strategies for health and performance, about one message per month via WhatsApp. To start: a blood test checklist and 5 superfoods for energy and performance.</p>
+        <p class="lead">Join the HECK Insider and get fresh updates and exclusive content straight to your inbox.</p>
       </div>
-      <div><a class="btn btn-secondary" href="https://api.whatsapp.com/send/?phone=4916090255862&amp;text=START+HECK+INSIDER&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener">Join HECK Insider</a></div>
+      <form class="ins-form" data-source="home" novalidate>
+        <input type="email" name="email" placeholder="Your email address" autocomplete="email" required aria-label="Your email address">
+        <input class="ins-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="ins-c"><input type="checkbox" name="consent"><span>I would like to receive the HECK Insider by email. You can unsubscribe at any time. See the <a href="/privacy-policy.html" target="_blank" rel="noopener">privacy policy</a>.</span></label>
+        <button class="btn btn-primary" type="submit">Join HECK Insider</button>
+        <div class="ins-msg" role="status" aria-live="polite"></div>
+      </form>
     </div>
   </div>
 </section>
@@ -604,5 +611,6 @@ details p{padding:0 40px 24px 0;color:var(--muted);max-width:62ch}
 })();
 </script>
 
+<script src="/assets/insider-form.js" defer></script>
 </body>
 </html>

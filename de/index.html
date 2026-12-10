@@ -309,6 +309,7 @@ details p{padding:0 40px 24px 0;color:var(--muted);max-width:62ch}
 </style>
 
 <style>html{color-scheme:dark;background:#0A191C}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="stylesheet" href="/assets/insider-form.css">
 </head>
 <body>
 <header class="nav">
@@ -544,9 +545,15 @@ details p{padding:0 40px 24px 0;color:var(--muted);max-width:62ch}
       <div>
         <div class="eyebrow">HECK Insider</div>
         <h2>Noch nicht bereit? Starte kostenlos.</h2>
-        <p class="lead">Evidenzbasierte Strategien für Gesundheit und Performance, etwa eine Nachricht pro Monat per WhatsApp. Zum Start: Blutbild-Checkliste und 5 Superfoods für Energie und Performance.</p>
+        <p class="lead">Trag dich in den HECK Insider ein und bekomme frische Updates und exklusive Inhalte direkt per E-Mail.</p>
       </div>
-      <div><a class="btn btn-secondary" href="https://api.whatsapp.com/send/?phone=4916090255862&amp;text=START+HECK+INSIDER&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener">HECK Insider beitreten</a></div>
+      <form class="ins-form" data-source="home" novalidate>
+        <input type="email" name="email" placeholder="Deine E-Mail-Adresse" autocomplete="email" required aria-label="Deine E-Mail-Adresse">
+        <input class="ins-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="ins-c"><input type="checkbox" name="consent"><span>Ich möchte den HECK Insider per E-Mail erhalten. Abmeldung ist jederzeit möglich. Mehr in der <a href="/datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a>.</span></label>
+        <button class="btn btn-primary" type="submit">HECK Insider beitreten</button>
+        <div class="ins-msg" role="status" aria-live="polite"></div>
+      </form>
     </div>
   </div>
 </section>
@@ -604,5 +611,6 @@ details p{padding:0 40px 24px 0;color:var(--muted);max-width:62ch}
 })();
 </script>
 
+<script src="/assets/insider-form.js" defer></script>
 </body>
 </html>
