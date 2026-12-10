@@ -65,8 +65,12 @@ h2{font-size:clamp(1.6rem,3.4vw,2.4rem)}
 .chap{list-style:none;margin:22px 0 0;padding:0;max-width:62ch}.chap li{display:flex;gap:18px;padding:10px 0;border-bottom:1px solid var(--line)}.chap b{font:500 .85rem var(--mono);color:var(--accent);flex:none;padding-top:.2em}
 .box{border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:clamp(26px,4vw,44px);display:grid;gap:22px}
 .box h2{font-size:clamp(1.4rem,2.8vw,2rem)}
-.box .lead{font-size:1rem}
-.box .ins-form{max-width:560px}
+.box{gap:30px}
+.box h2+.lead{margin-top:14px}
+.box .lead{font-size:1rem;line-height:1.6}
+.box .ins-form{max-width:560px;gap:18px}
+.box .ins-form label.ins-c{margin-block:2px 8px;line-height:1.55}
+.box .ins-form .ins-msg{min-height:0}
 .dl{margin-top:4px}
 .deep{background:var(--deep);color:var(--on-deep)}
 .final{text-align:center}.final h2{font-weight:300;max-width:20ch;margin-inline:auto;font-size:clamp(1.9rem,4.6vw,3.2rem)}
