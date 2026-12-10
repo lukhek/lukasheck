@@ -9,3 +9,7 @@
 .ins-msg.ok{color:var(--accent)}
 .ins-msg.err{color:#E8A0A0}
 .ins-form button[disabled]{opacity:.6;cursor:wait}
+
+.insider .ins-form{max-width:440px}@media(max-width:899px){.insider .ins-form{max-width:none}}
+.ins-form input[type=email]::placeholder{color:var(--muted);opacity:.8}
+.ins-form button.btn{width:100%}

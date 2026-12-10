@@ -309,7 +309,22 @@ details p{padding:0 40px 24px 0;color:var(--muted);max-width:62ch}
 </style>
 
 <style>html{color-scheme:dark;background:#0A191C}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<link rel="stylesheet" href="/assets/insider-form.css">
+<style>
+.ins-form{display:grid;gap:12px;width:100%}
+.ins-form input[type=email]{width:100%;min-height:52px;padding:12px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--fg);font:500 1rem var(--font)}
+.ins-form input[type=email]:focus{outline:2px solid var(--accent);outline-offset:2px;border-color:var(--accent)}
+.ins-form label.ins-c{display:flex;gap:10px;align-items:flex-start;font-size:.82rem;line-height:1.45;color:var(--muted)}
+.ins-form label.ins-c input{margin-top:3px;flex:none;accent-color:var(--accent)}
+.ins-form label.ins-c a{color:var(--fg)}
+.ins-form .ins-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ins-msg{font-size:.9rem;min-height:1.2em}
+.ins-msg.ok{color:var(--accent)}
+.ins-msg.err{color:#E8A0A0}
+.ins-form button[disabled]{opacity:.6;cursor:wait}
+.insider .ins-form{max-width:440px}@media(max-width:899px){.insider .ins-form{max-width:none}}
+.ins-form input[type=email]::placeholder{color:var(--muted);opacity:.8}
+.ins-form button.btn{width:100%}
+</style>
 </head>
 <body>
 <header class="nav">
